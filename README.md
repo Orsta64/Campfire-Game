@@ -1,2 +1,2 @@
-# Echo
-A LUA based game using LOVE
+#CampFire Game
+A game using Godot
